@@ -1,0 +1,23 @@
+# Node / Backend
+node_modules/
+.env
+.env.*
+!.env.example
+*.log
+
+# Flutter / Mobile
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+**/.gradle/
+**/Pods/
+**/*.iml
+.idea/
+
+# OS & Local Assignment Brief
+.DS_Store
+Thumbs.db
+GetFly_App_Task.pdf
+TASK_SPEC.md
